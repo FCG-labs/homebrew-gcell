@@ -2,7 +2,9 @@
 
 **English** | [한국어](README.ko.md)
 
-Install the gcell Mac app with [Homebrew](https://brew.sh).
+gcell is an AI agent work harness that runs on your Mac — it sorts the work you hand to AI agents into one list and asks you only for what needs a decision. Product page: [genetics.sh/en/gcell](https://genetics.sh/en/gcell/)
+
+This repository installs the gcell Mac app with [Homebrew](https://brew.sh).
 
 ## Install
 
