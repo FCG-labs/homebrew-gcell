@@ -2,7 +2,9 @@
 
 [English](README.md) | **한국어**
 
-gcell Mac 앱을 [Homebrew](https://brew.sh)로 설치합니다.
+gcell은 Mac에서 도는 AI 에이전트 작업 하네스입니다 — AI 에이전트에게 맡긴 일을 한 업무 목록으로 정리하고, 사람에게는 판단할 것만 묻습니다. 제품 소개: [genetics.sh/gcell](https://genetics.sh/gcell/)
+
+이 저장소는 gcell Mac 앱을 [Homebrew](https://brew.sh)로 설치하는 곳입니다.
 
 ## 설치
 
