@@ -1,6 +1,6 @@
 cask "gcell" do
-  version "1.0.1"
-  sha256 "8c387a039abcbb53c459f314d08d159aa2af49039a8a1cea94bbdb0d3ddfe361"
+  version "1.0.2"
+  sha256 "412c82d1133f985578976d71368cbf3ccac82ab30219d25c1576e39284f85ded"
 
   url "https://github.com/FCG-labs/homebrew-gcell/releases/download/v#{version}/gcell-#{version}.zip"
   name "gcell"
@@ -9,7 +9,7 @@ cask "gcell" do
 
   # 새 판은 앱이 스스로 받는다(자동 업데이트) — brew upgrade는 --greedy일 때만 이 앱을 건드린다. 판 목록은 앱과 같은 것을 읽는다
   livecheck do
-    url "https://gcell-relay.develop-fcg.workers.dev/dl/appcast.xml"
+    url "https://github.com/FCG-labs/homebrew-gcell/releases/latest/download/appcast.xml"
     strategy :sparkle
   end
 
